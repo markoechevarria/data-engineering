@@ -7,5 +7,4 @@
 * IP masquerading hides a whole private CIDR IP block behind a single public IP
 * Gives Private CIDR range outgoing internet access, incoming access doesn't work
 Outgoing connections can be initiated, and can receive response data, but connections from the public internet to these private IPs cannot be initiated
-* 
-
+* A route table needs to point to the NAT Gateway
