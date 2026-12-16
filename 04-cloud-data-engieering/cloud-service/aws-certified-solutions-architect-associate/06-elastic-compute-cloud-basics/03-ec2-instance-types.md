@@ -17,5 +17,7 @@
 ## Decoding EC2 Types
 
 * Instance Type: `R8gd.8xlarge`
-* Instance Family: `R` First letter
-* 
+* Instance Family: `R` First spot
+* Intance Generation: `8` Second spot
+* Instance Size: '8xlarge' after the dot
+* Additional Options: between the Instance Generation and the Instance Size
