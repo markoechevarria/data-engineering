@@ -1,0 +1,23 @@
+# Structured Streaming methods
+
+## DataStreamReader
+
+* Can be used to read input stream from a external data source
+```
+df = spark.readStream
+          .format("format")
+          .schema(schema)
+          .load("path")
+```
+* Most of the common methods available for batch processing are also available for stream processing
+* There are some operations which are not supported due to the continuous and unbounded nature of the streaming data. Mainly, these operations are the ones which require the full dataset rather than just the data from the micro-batch, things like order by aggreations, etc. Structured streaming enables techniques such as watermarking and windowing to handle these kind of scenarios
+
+## DataStreamWriter
+
+* To write the data to the sink
+```
+df.writeStream
+    .format("format")
+    .option("checkpointLocation", "checkpoint_path")
+    .toTable
+```
